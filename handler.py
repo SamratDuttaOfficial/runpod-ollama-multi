@@ -48,7 +48,7 @@ def handler(job):
         r = requests.post(
             f"{OLLAMA_BASE}/api/{method}",
             json=payload,
-            timeout=300,
+            timeout=6000,
         )
         r.raise_for_status()
         return r.json()
